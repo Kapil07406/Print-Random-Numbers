@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Print Random Numbers</title>
+</head>
+
+<body>
+
+    <h1>Random Numbers Between 1 and 50</h1>
+
+    <button onclick="printNumbers()">Print Numbers</button>
+
+    <p id="output"></p>
+
+    <script>
+
+        function printNumbers() {
+
+            let count = 1;
+            let result = "";
+
+            while (count <= 10) {
+
+                let num = Math.floor(Math.random() * 50) + 1;
+
+                result += num + "<br>";
+
+                count++;
+
+            }
+
+            document.getElementById("output").innerHTML = result;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
